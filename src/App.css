@@ -156,7 +156,7 @@ section {
 .skill-card {
   padding: 40px;
   border-radius: 12px;
-  background-color: #bef3f6e5;
+  background-color: #cfebede5;
   box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
   transition: 0.3s ease;
   text-align: left;
@@ -216,7 +216,7 @@ section {
 
 /* Project Card */
 .project-card {
-  background-color: #b3e7ef8b;
+  background-color: #cfebede5;
   padding: 40px;
   border-radius: 15px;
   box-shadow: 0 15px 40px rgba(11, 61, 145, 0.06);
