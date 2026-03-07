@@ -22,7 +22,7 @@ function Hero() {
           </p>
 <br />  
           <div>
-            <a href="/resume.pdf" target="_blank" rel="noopener noreferrer">
+            <a href="/Farsana-Resume.pdf" target="_blank" rel="noopener noreferrer">
               <Button className="modern-btn custom-resume-btn">
   View Resume
 </Button>
